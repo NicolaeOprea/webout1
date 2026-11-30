@@ -66,11 +66,11 @@ function Home() {
     animate={{ opacity: 1, y: 0 }}
     transition={{ duration: 0.8 }}
     className="mb-6"
-  ><div className="text-sm md:text-base font-medium text-terracotta tracking-widest uppercase mb-4">
-              Willkommen zu
-            </div><h1 className="brand-script text-5xl md:text-7xl text-olive-dark mb-4 leading-tight">
+  ><div className="mb-1 flex items-center justify-center gap-4 font-serif text-xl font-bold text-olive-dark md:text-2xl">
+              <span className="h-px w-12 bg-olive-dark" />DA<span className="h-px w-12 bg-olive-dark" />
+            </div><h1 className="brand-script text-7xl text-olive-dark md:text-9xl leading-tight">
               gemelli
-            </h1><Link to="/login" className="italian-flag-accent mx-auto mb-6 flex h-8 w-40 overflow-hidden rounded shadow-md ring-1 ring-stone/10 md:h-10 md:w-56" aria-label="Italienische Flagge">
+            </h1><p className="mt-1 text-lg font-bold uppercase text-terracotta md:text-2xl">Trattoria &amp; Pizzeria</p><p className="mb-4 text-sm font-bold uppercase text-olive-dark md:text-base">Cucina Italiana</p><Leaf size={30} className="mx-auto mb-4 text-olive-dark" aria-hidden="true" /><Link to="/login" className="italian-flag-accent mx-auto mb-6 flex h-8 w-40 overflow-hidden rounded shadow-md ring-1 ring-stone/10 md:h-10 md:w-56" aria-label="Italienische Flagge">
               <span className="flex-1 bg-[#008C45]" />
               <span className="flex-1 bg-white" />
               <span className="flex-1 bg-[#CD212A]" />

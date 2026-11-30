@@ -3,6 +3,13 @@
 @tailwind utilities;
 
 @font-face {
+  font-family: 'GemelliScript';
+  src: url('/fonts/great-vibes.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'SaporeSans';
   src: url('/fonts/sapore-sans.ttf') format('truetype');
   font-weight: 300 700;
@@ -30,8 +37,8 @@
 
 @layer components {
   .brand-script {
-    font-family: 'Segoe Script', 'Bradley Hand', 'Brush Script MT', cursive;
-    font-weight: 600;
+    font-family: 'GemelliScript', cursive;
+    font-weight: 400;
     letter-spacing: 0;
   }
 
