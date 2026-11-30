@@ -20,9 +20,9 @@ function UberUns() {
     transition={{ duration: 0.6 }}
     viewport={{ once: true }}
   ><h2 className="font-serif text-4xl font-bold text-stone mb-6">
-              Willkommen bei Sapore Mediterraneo
+              Willkommen bei gemelli
             </h2><div className="space-y-6 text-stone-light leading-relaxed"><p>
-                Sapore Mediterraneo steht für Authentizität, Leidenschaft und die wahre Essenz der italienischen Kulinarik. 
+                gemelli steht für Authentizität, Leidenschaft und die wahre Essenz der italienischen Kulinarik. 
                 In unserem Restaurant in Brunnthal erleben Sie nicht nur Essen – Sie erleben eine Geschichte.
               </p><p>
                 Unsere Küche verbindet Tradition mit modernem Flair. Jedes Gericht wird nach überlieferten Rezepten zubereitet, 
@@ -73,7 +73,7 @@ function UberUns() {
   ><h2 className="font-serif text-4xl font-bold text-stone mb-6">
               Unser Team
             </h2><p className="text-lg text-stone-light leading-relaxed mb-6">
-              Sapore Mediterraneo wird von einem engagierten Team geleitet, das eine gemeinsame Leidenschaft teilt: 
+              gemelli wird von einem engagierten Team geleitet, das eine gemeinsame Leidenschaft teilt: 
               authentische italienische Kulinarik mit Liebe zum Detail.
             </p><p className="text-lg text-stone-light leading-relaxed">
               Von der Küche bis zum Service – jeder arbeitet daran, dass Sie ein unvergessliches Erlebnis haben. 

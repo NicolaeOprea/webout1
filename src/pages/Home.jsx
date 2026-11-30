@@ -54,7 +54,7 @@ function Home() {
   ];
   return <div>{
     /* Hero Section */
-  }<section className="relative -mt-[68px] flex h-screen items-center justify-center overflow-hidden md:-mt-[100px]">{
+  }<section className="relative flex min-h-[calc(100vh-68px)] items-center justify-center overflow-hidden py-12">{
     /* Background */
   }<div className="absolute inset-0 bg-gradient-to-b from-terracotta-light to-cream opacity-60" /><div
     className="absolute inset-0"
@@ -68,8 +68,8 @@ function Home() {
     className="mb-6"
   ><div className="text-sm md:text-base font-medium text-terracotta tracking-widest uppercase mb-4">
               Willkommen zu
-            </div><h1 className="font-serif text-5xl md:text-7xl font-bold text-stone mb-4 leading-tight">
-              Sapore<br />Mediterraneo
+            </div><h1 className="brand-script text-5xl md:text-7xl text-olive-dark mb-4 leading-tight">
+              gemelli
             </h1><Link to="/login" className="italian-flag-accent mx-auto mb-6 flex h-8 w-40 overflow-hidden rounded shadow-md ring-1 ring-stone/10 md:h-10 md:w-56" aria-label="Italienische Flagge">
               <span className="flex-1 bg-[#008C45]" />
               <span className="flex-1 bg-white" />
@@ -104,7 +104,7 @@ function Home() {
   ><h2 className="font-serif text-4xl md:text-5xl font-bold text-stone mb-6">
               Italienische Authentizität<br />trifft auf Gastfreundschaft
             </h2><p className="text-lg text-stone-light leading-relaxed mb-6">
-              Bei Sapore Mediterraneo bringen wir die Essenz der italienischen Küche direkt auf Ihren Tisch. 
+              Bei gemelli bringen wir die Essenz der italienischen Küche direkt auf Ihren Tisch. 
               Mit Rezepten, die über Generationen weitergegeben wurden, und Zutaten von höchster Qualität, 
               schaffen wir ein kulinarisches Erlebnis, das Sie in die Wärme Süditaliens versetzt.
             </p><p className="text-base text-stone">
@@ -131,7 +131,7 @@ function Home() {
     transition={{ duration: 0.7 }}
     viewport={{ once: true }}
   ><h2 className="font-serif text-4xl md:text-4xl font-bold text-stone mb-6">
-                Warum Sapore<br />Mediterraneo?
+                Warum gemelli?
               </h2><div className="space-y-6">{[
     { title: "Authentische Rezepte", desc: "Traditionelle Methoden, die seit Generationen erprobt sind" },
     { title: "Hochwertige Zutaten", desc: "Sorgf\xE4ltig ausgew\xE4hlte Produkte f\xFCr unvergleichlichen Geschmack" },
@@ -197,7 +197,7 @@ function Home() {
     viewport={{ once: true }}
     className="rounded-lg overflow-hidden shadow-lg h-96"
   ><iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2607.8929746391157!2d11.583300!3d48.003000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479dd1e8e8e8e8e9%3A0x0!2sSapore%20Mediterraneo!5e0!3m2!1sde!2sde!4v1234567890"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2607.8929746391157!2d11.583300!3d48.003000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479dd1e8e8e8e8e9%3A0x0!2sgemelli!5e0!3m2!1sde!2sde!4v1234567890"
     width="100%"
     height="100%"
     style={{ border: 0 }}

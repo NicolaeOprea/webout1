@@ -56,7 +56,7 @@ function getLocationId(location) {
 
 function ReservationOrderPage({
   businessSlug = process.env.REACT_APP_BUSINESS_SLUG || "sapore-mediterraneo",
-  businessName = "Sapore Mediterraneo",
+  businessName = "gemelli",
   menuItems = mockMenu
 }) {
   const [reservationType, setReservationType] = useState("takeaway");

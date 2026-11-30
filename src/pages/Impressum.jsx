@@ -18,12 +18,12 @@ function Impressum() {
     className="prose prose-sm max-w-none text-stone-light space-y-8"
   ><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
                 Anbieter
-              </h2><p className="space-y-2"><div className="font-medium text-stone">Sapore Mediterraneo</div><div>Fichtenstraße 33</div><div>85649 Brunnthal</div><div>Deutschland</div></p></div><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
+              </h2><p className="space-y-2"><div className="font-medium text-stone">gemelli</div><div>Fichtenstraße 33</div><div>85649 Brunnthal</div><div>Deutschland</div></p></div><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
                 Kontaktinformationen
               </h2><p><strong>Telefon:</strong> <a href="tel:+498104889110" className="text-terracotta hover:text-terracotta-light">+49 8104 8891110</a><br /><strong>E-Mail:</strong> <a href="mailto:info@sapore-med.de" className="text-terracotta hover:text-terracotta-light">info@sapore-med.de</a></p></div><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
                 Betriebskommentar
               </h2><p>
-                Diese Website wird von Sapore Mediterraneo, einem Restaurant in Brunnthal, Deutschland, betrieben.
+                Diese Website wird von gemelli, einem Restaurant in Brunnthal, Deutschland, betrieben.
                 Alle Informationen auf dieser Website sind auf Englisch und Deutsch verfügbar.
               </p></div><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
                 Haftungsausschluss
@@ -41,7 +41,7 @@ function Impressum() {
                 deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung 
                 außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des Autors bzw. Schöpfers. 
                 Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. 
-                Solange die Inhalte auf dieser Seite nicht von Sapore Mediterraneo schwarz als urheberrechtsverletzend 
+                Solange die Inhalte auf dieser Seite nicht von gemelli schwarz als urheberrechtsverletzend 
                 gekennzeichnet worden sind, gelten die Inhalte als nicht von Urheberrechten Dritter verletzt.
               </p></div><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
                 Datenschutz
@@ -58,7 +58,7 @@ function Impressum() {
               </p></div><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
                 Besitztitel und Namensrechte
               </h2><p>
-                Sapore Mediterraneo® ist eine eingetragene Marke. Alle anderen Namen oder Marken können Marken 
+                gemelli® ist eine eingetragene Marke. Alle anderen Namen oder Marken können Marken 
                 eines Anderen sein.
               </p></div></motion.div></div></section></div>;
 }

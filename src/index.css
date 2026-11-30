@@ -29,6 +29,12 @@
 }
 
 @layer components {
+  .brand-script {
+    font-family: 'Segoe Script', 'Bradley Hand', 'Brush Script MT', cursive;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
   .btn-primary {
     @apply px-6 py-3 bg-terracotta text-cream rounded-lg font-medium hover:bg-opacity-90 transition-all duration-300 cursor-pointer;
   }
@@ -57,13 +63,13 @@
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  overflow-x: clip;
   width: 100%;
 }
 
 body,
 #root {
-  overflow-x: hidden;
+  overflow-x: clip;
   width: 100%;
   max-width: 100%;
 }

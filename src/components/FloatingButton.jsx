@@ -9,7 +9,7 @@ function FloatingButton() {
     exit={{ opacity: 0, scale: 0.8 }}
     className="fixed bottom-24 right-6 md:right-8 flex flex-col gap-3 z-40"
   ><motion.a
-    href="https://wa.me/498104889110?text=Hallo%20Sapore%20Mediterraneo"
+    href="https://wa.me/498104889110?text=Hallo%20gemelli"
     target="_blank"
     rel="noopener noreferrer"
     whileHover={{ scale: 1.1 }}

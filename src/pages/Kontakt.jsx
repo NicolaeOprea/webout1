@@ -143,7 +143,7 @@ function Kontakt() {
     viewport={{ once: true }}
     className="rounded-lg overflow-hidden shadow-lg h-96 md:h-auto"
   ><iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2607.8929746391157!2d11.583300!3d48.003000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479dd1e8e8e8e8e9%3A0x0!2sSapore%20Mediterraneo!5e0!3m2!1sde!2sde!4v1234567890"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2607.8929746391157!2d11.583300!3d48.003000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479dd1e8e8e8e8e9%3A0x0!2sgemelli!5e0!3m2!1sde!2sde!4v1234567890"
     width="100%"
     height="100%"
     style={{ border: 0, minHeight: "400px" }}
@@ -162,7 +162,7 @@ function Kontakt() {
               Schneller Kontakt
             </h2><div className="flex flex-col md:flex-row gap-4 justify-center"><a href="tel:+498104889110" className="btn-primary">
                 Anrufen
-              </a><a href="https://wa.me/498104889110?text=Hallo%20Sapore%20Mediterraneo" className="btn-secondary" target="_blank" rel="noopener noreferrer">
+              </a><a href="https://wa.me/498104889110?text=Hallo%20gemelli" className="btn-secondary" target="_blank" rel="noopener noreferrer">
                 WhatsApp
               </a><a href="mailto:info@sapore-med.de" className="btn-outline">
                 E-Mail schreiben

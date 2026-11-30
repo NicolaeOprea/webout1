@@ -20,7 +20,7 @@ function Datenschutz() {
     className="prose prose-sm max-w-none text-stone-light space-y-8"
   ><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
                 1. Verantwortlicher
-              </h2><p><strong>Sapore Mediterraneo</strong><br />
+              </h2><p><strong>gemelli</strong><br />
                 Fichtenstraße 33<br />
                 85649 Brunnthal<br />
                 Deutschland<br /><strong>Telefon:</strong> <a href="tel:+498104889110" className="text-terracotta hover:text-terracotta-light">+49 8104 8891110</a><br /><strong>E-Mail:</strong> <a href="mailto:info@sapore-med.de" className="text-terracotta hover:text-terracotta-light">info@sapore-med.de</a></p></div><div><h2 className="font-serif text-3xl font-bold text-stone mb-4">
